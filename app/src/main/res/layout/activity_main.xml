@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="45dp">
+
+
+        <!-- JUDUL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kalkulator BMI"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:textColor="#F698"
+            android:fontFamily="@font/game_bubble"/>
+
+
+
+        <!-- INPUT CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bgtxt3"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/etTinggi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tinggi badan (cm)"
+                android:inputType="number"
+                android:textColor="#F698"
+                android:background="@drawable/bgtxt3"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/etBerat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Berat badan (kg)"
+                android:inputType="number"
+                android:background="@drawable/bgtxt3"
+                android:textColor="#F698"
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/btnHitung"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hitung BMI"
+                android:textColor="#FFF9D1"
+                android:layout_marginTop="16dp"
+                android:textSize="20sp"
+                android:fontFamily="@font/game_bubble"
+                android:backgroundTint="#F698"/>
+        </LinearLayout>
+
+        <!-- HASIL -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bgtxt2">
+
+            <TextView
+                android:id="@+id/tvHasil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BMI : -\nKategori : -"
+                android:textSize="25sp"
+                android:textColor="#FFF9D1"
+                android:fontFamily="@font/game_bubble"/>
+
+
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="450dp"
+            android:layout_height="231dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="35dp"
+            android:contentDescription="BMI Icon"
+            android:src="@drawable/bmi"
+            android:clipToOutline="true"
+            android:background="@drawable/bgrounded"/>
+
+    </LinearLayout>
+
+</ScrollView>
